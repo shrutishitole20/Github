@@ -1,0 +1,38 @@
+There are multiple cases where we may accidentally add or commit changes that we don't want. Git provides different commands to undo these changes.
+Case 1: Staged Changes (Changes added but not committed)
+Staged changes are the changes that have been added using git add but have not yet been committed.
+
+For example, we have a file where we already made a commit. After that, we deleted some content and accidentally executed git add .. Now, those changes are in the staging area.
+
+To remove changes from the staging area, we can use:
+git reset <filename>
+Or
+git reset
+- git reset <filename> – Removes the specified file from the staging area.
+- git reset – Removes all staged changes from the staging area.
+Note: These commands do not delete your actual file changes. They only unstage them.
+Case 2: Committed Changes (Undo the last commit)
+If we have committed changes by mistake and want to go one step back, we can use:
+git reset HEAD~1
+This removes the last commit and moves the changes back to the staging area?
+
+Correction: By default, git reset HEAD~1 moves the changes back to the working directory as unstaged changes.
+
+If we want to keep the changes staged, we can use:
+git reset --soft HEAD~1
+Case 3: Committed Changes (Undo multiple commits)
+If we want to go back multiple commits, we can use the commit hash.
+
+First, check the commit history:
+git log
+This displays the commit history along with commit hashes and messages.
+
+To go back to a specific commit:
+git reset <commit-hash>
+This moves the current branch to the specified commit and keeps the changes from later commits in the working directory as unstaged changes.
+
+If we want to completely remove the changes after a specific commit, we can use:
+git reset --hard <commit-hash>
+This moves the branch to the specified commit and discards the changes from later commits and any uncommitted changes.
+
+Note: git reset --hard can permanently delete uncommitted work. Use it carefully, especially if the commits have already been pushed to GitHub.
