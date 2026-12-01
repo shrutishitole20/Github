@@ -1,0 +1,58 @@
+There are two ways to merge branches.
+
+1. Using Git commands
+2. Using GitHub with the help of a Pull Request (PR)
+
+1. Using Git Commands
+
+git diff `<branch-name>`
+
+Used to compare changes between files, branches, commits, and more.
+
+```
+git diff <branch-name>
+```
+
+git merge `<branch-name>`
+
+Used to merge changes from one branch into another branch.
+
+```
+git merge <branch-name>
+```
+
+Steps to compare and merge branches:
+
+First, check the current branch properly.
+
+```
+git branch
+```
+
+Compare the changes between the current branch and the main branch.
+
+```
+git diff main
+```
+
+Merge the main branch into the current branch.
+
+```
+git merge main
+```
+
+2. Using GitHub – Pull Request (PR)
+
+PR means Pull Request.
+
+A Pull Request allows developers to inform others about the changes they have pushed to a branch in a repository on GitHub.
+
+For example, I have created my own branch and completed my work. Now, I want to merge my changes into the main branch.
+
+To do this, I create a Pull Request on GitHub.
+
+The senior developer or team lead reviews the Pull Request and checks whether there are any issues or changes required.
+
+If everything is correct, they approve and merge the Pull Request into the main branch.
+
+If any changes are required, they provide feedback, and I make the necessary changes before the Pull Request is approved.
