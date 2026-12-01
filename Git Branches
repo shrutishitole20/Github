@@ -1,0 +1,72 @@
+Git Branch
+When multiple developers are working on different features of the same project, they cannot wait for each other to finish their work. So, they create separate branches to work independently without affecting the main branch.
+
+Once their work is completed and tested, they merge their branches into the main branch, which contains the original codebase.
+Git Branch Commands
+1. git branch
+   
+   Used to check all available local branches and identify the current branch.
+   git branch
+2. git branch -M main
+   
+   Used to rename the current branch to main.
+   git branch -M main
+3. git checkout <branch-name>
+   
+   Used to switch from the current branch to another existing branch.
+   git checkout <branch-name>
+4. git checkout -b <new-branch-name>
+   
+   Used to create a new branch and switch to it immediately.
+   git checkout -b feature-login
+5. git branch -d <branch-name>
+   
+   Used to delete a branch that has already been merged.
+   git branch -d feature-login
+Example
+git checkout -b feature-login
+Create a new branch for the login feature.
+git add .
+git commit -m "Added login feature"
+Save the changes in the new branch.
+git checkout main
+Switch back to the main branch.
+git merge feature-login
+Merge the login feature branch into the main branch.
+This might also interest you.
+Ad
+Ad options
+Learn more
+
+don't highlightl
+Git Branch
+When multiple developers are working on different features of the same project, they cannot wait for each other to finish their work. So, they create separate branches to work independently without affecting the main branch.
+
+Once their work is completed and tested, they merge their branches into the main branch, which contains the original codebase.
+Git Branch Commands
+1. git branch
+   
+   Used to check all available local branches and identify the current branch.
+   git branch
+2. git branch -M main
+   
+   Used to rename the current branch to main.
+   git branch -M main
+3. git checkout <branch-name>
+   
+   Used to switch from the current branch to another existing branch.
+   git checkout <branch-name>
+4. git checkout -b <new-branch-name>
+   
+   Used to create a new branch and switch to it immediately.
+   git checkout -b feature-login
+5. git branch -d <branch-name>
+   
+   Used to delete a branch that has already been merged.
+   git branch -d feature-login
+Example
+git checkout -b feature-login
+git add .
+git commit -m "Added login feature"
+git checkout main
+git merge feature-login
