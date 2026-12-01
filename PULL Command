@@ -1,0 +1,23 @@
+git pull origin main
+
+Used to fetch and download changes from a remote repository and immediately integrate them into the current local branch.
+
+Steps to update the local main branch:
+
+First, switch to the main branch.
+
+```
+git checkout main
+```
+
+Check the current branch.
+
+```
+git branch
+```
+
+Pull the latest changes from the remote main branch.
+
+```
+git pull origin main
+```
