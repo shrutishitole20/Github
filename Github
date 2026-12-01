@@ -1,0 +1,8 @@
+A website that allows developers to store and manage their code using Git is **GitHub**.
+
+[https://github.com](https://github.com?utm_source=chatgpt.com)
+
+- It provides repositories to store and manage code.
+- Repositories can be Public or Private.
+- It has a `README.md` file that contains detailed information about the project.
+- Here, we can commit changes properly and push them to the repository.
