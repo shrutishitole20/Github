@@ -1,0 +1,46 @@
+1. Clone
+git clone is used to copy a repository from GitHub to our local machine.
+git clone <repository-link>
+
+
+2. Status
+git status displays the current state of files in our local repository.
+git status
+
+
+3. File States in Git
+- Untracked: A new file created locally that is not yet tracked by Git.
+- Modified: A file that has been changed after the last commit.
+- Staged: A file that is ready to be committed.
+- Unmodified: A file that has not been changed since the last commit.
+4. Add
+git add is used to add new or modified files to the staging area.
+git add <file-name>
+
+
+If we do not want to write the name of every file, we can use:
+git add .
+
+
+By default, this stages all new and modified files in the current directory and its subdirectories.
+5. Commit
+git commit is used to record changes in the local repository.
+git commit -m "some message"
+
+
+Here, -m is used to add a commit message that describes the changes.
+6. Push
+git push is used to upload committed changes from the local repository to the remote repository on GitHub.
+git push origin main
+
+
+- origin – Name of the remote repository.
+- main – Name of the branch.
+Steps to Commit and Push Changes
+git add .
+git status
+git commit -m "Your commit message"
+git push origin main
+
+
+Remember: git add stages the changes, git commit saves them in the local repository, and git push uploads them to GitHub.
