@@ -1,0 +1,40 @@
+Git Init Command
+git init – Used to initialize a new Git repository in a local project folder.
+git init
+
+
+Git Remote
+git remote add origin – Used to connect the local repository to a remote repository on GitHub.
+git remote add origin <repository-link>
+
+
+Git Remote -v
+Used to display the remote repository URLs (fetch and push).
+git remote -v
+
+
+Git Branch
+Used to display the current branch and all available local branches.
+git branch
+
+
+Git Branch -M main
+Used to rename the current branch to main.
+git branch -M main
+
+
+Git Push
+Used to upload committed changes from the local repository to the remote repository on GitHub.
+git push origin main
+
+
+Steps to Create a Local Repository and Connect It to GitHub
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin <repository-link>
+git branch -M main
+git push -u origin main
+
+
+-u sets the upstream branch, so next time you can simply use git push.
