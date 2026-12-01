@@ -1,0 +1,60 @@
+A merge conflict is an event that occurs when Git is unable to automatically resolve differences in code between two commits or branches.
+
+There are two common ways to resolve merge conflicts:
+1. Using a Pull Request (PR) on GitHub.
+2. Using Git merge through the command line.
+Merge Conflict Example
+Suppose we have one file, and two developers, B1 and B2, make changes to the same part of that file.
+
+When we try to merge both branches, Git may not understand which changes should be kept. In that situation, a merge conflict occurs.
+
+Git cannot decide which changes are correct, so we need to resolve the conflict manually.
+Steps to Resolve Merge Conflicts
+1. Open the file where the merge conflict has occurred.
+2. Git shows conflict markers in the file:
+<<<<<<< HEAD
+Changes made in the current branch
+=======
+Changes made in the other branch
+>>>>>>> branch-name
+
+
+3. Check both changes and decide which code you want to keep.
+4. Manually edit the file and remove the conflict markers (<<<<<<<, =======, >>>>>>>).
+5. Save the file after resolving the conflict.
+6. Check the status:
+git status
+
+
+7. Add the resolved files to the staging area:
+git add .
+
+
+8. Commit the resolved changes:
+git commit -m "Resolved merge conflicts"
+
+
+9. Check the status again:
+git status
+
+
+Other Useful Git Commands
+git diff
+
+
+Used to see changes in the working directory that have not been staged.
+git diff main
+
+
+Used to compare the current working tree with the main branch.
+git checkout main
+
+
+Used to switch to the main branch.
+
+Note: If you are merging a feature branch into main, first switch to main and then run:
+git checkout main
+git merge feature-branch
+
+
+If a conflict occurs, resolve it manually and follow the steps above.
