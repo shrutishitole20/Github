@@ -1,0 +1,14 @@
+A Version Control System (VCS) is a tool that helps us track changes in code.
+
+- It is free and open-source.
+- It can be used for small as well as large projects.
+- With the help of Git, we can track the history of our code.
+
+For example, if I have a project and I make many changes to it, but while making new changes, I get an error, I want to revert the changes. I can do this in two ways:
+
+1. Manually: I can undo the changes manually.
+2. Using Git: I can track the Git history and revert to the previous version of my code.
+
+When we work on our own repository, usually one person works on a project. But in a company, multiple developers work on the same project. It becomes difficult to track who is working on which feature and what changes they have made.
+
+That's why we use Git. It helps us track changes, maintain the project history, identify who made which changes, and collaborate with multiple users on the same project.
